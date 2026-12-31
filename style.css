@@ -1,0 +1,41 @@
+h1 {
+    font-size: 3.5em;
+    color: #A5b4fc;
+    font-family: "Montserrat";
+}
+
+p {
+    font-size: 1.1em;
+    font-family: "Manrope";
+}
+
+ul {
+    font-size: 1em;
+    font-family: "Manrope";
+}
+
+a {
+    text-decoration: none;
+    font-size: 1em;
+    font-family: "Manrope";
+    color: black;
+}
+
+.important {
+    color: #a5b4fc;
+}
+.honorable{ 
+    background-color: white;
+    color:#242424;
+}
+body{  
+    background-color:  #1F2039;
+}
+p,ul,h2,li{ 
+    color: #F9F8FF;
+}
+.bt{ 
+    background: linear-gradient(#8E86B5, #ACAEED);
+    font-family: "manrope"; 
+    color: white;
+}
